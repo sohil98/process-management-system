@@ -1,0 +1,20 @@
+Tuesday 14 April 2026 09:15:15 PM IST : Viewed processes
+Tuesday 14 April 2026 09:18:05 PM IST : Started process: sleep 30
+Tuesday 14 April 2026 09:18:11 PM IST : Checked jobs
+Tuesday 14 April 2026 09:19:32 PM IST : Exited system
+Tuesday 14 April 2026 09:19:50 PM IST : Checked jobs
+Tuesday 14 April 2026 09:20:02 PM IST : Started process: sleep 30
+Tuesday 14 April 2026 09:20:04 PM IST : Checked jobs
+Tuesday 14 April 2026 09:20:26 PM IST : Killed process PID: 1002
+Tuesday 14 April 2026 09:20:52 PM IST : Changed priority PID 10089 to 23
+Wednesday 15 April 2026 11:41:34 AM IST : Viewed processes
+Wednesday 15 April 2026 11:41:46 AM IST : Started process: sleep20
+Wednesday 15 April 2026 11:41:51 AM IST : Checked jobs
+Wednesday 15 April 2026 11:42:23 AM IST : Exited system
+Wednesday 15 April 2026 11:44:56 AM IST : Viewed processes
+Wednesday 15 April 2026 11:45:13 AM IST : Started process: sleep 20
+Wednesday 15 April 2026 11:45:22 AM IST : Started process: firefox
+Wednesday 15 April 2026 11:45:48 AM IST : Checked jobs
+Wednesday 15 April 2026 11:46:18 AM IST : Searched PID: 1
+Wednesday 15 April 2026 11:49:35 AM IST : Exited system
+Wednesday 15 April 2026 11:54:57 AM IST : Exited system
